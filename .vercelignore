@@ -1,0 +1,10 @@
+.openai
+build
+db
+drizzle
+examples
+tests
+worker
+drizzle.config.ts
+eslint.config.mjs
+vite.config.ts
